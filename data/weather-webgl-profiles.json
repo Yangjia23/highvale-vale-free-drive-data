@@ -1,0 +1,107 @@
+{
+  "dataset": "highvale-v1.1-weather-and-webgl2-profiles",
+  "version": "1.1.0",
+  "builds": [
+    {
+      "mode": "full_180mb",
+      "title": "HIGHVALE v1.1 (24-Car Open World)",
+      "initialAssetPayloadMB": 180,
+      "vehiclesCount": 24,
+      "depotsCount": 11,
+      "weatherPresetsCount": 6,
+      "shaderCompileSecondsTypical": [5, 15],
+      "recommendedNetwork": "Wi-Fi or fast 5G/broadband",
+      "minRecommendedRamGB": 6
+    },
+    {
+      "mode": "lite_69mb",
+      "title": "Vale Free Drive Lite Demo (Compact Forest Build)",
+      "initialAssetPayloadMB": 69,
+      "vehiclesCount": 3,
+      "depotsCount": 1,
+      "weatherPresetsCount": 2,
+      "shaderCompileSecondsTypical": [3, 8],
+      "recommendedNetwork": "4G LTE / mobile data / Chromebook Wi-Fi",
+      "minRecommendedRamGB": 4
+    }
+  ],
+  "weatherPresets": [
+    {
+      "id": "valley-mist",
+      "name": "Valley mist",
+      "isDefault": true,
+      "surfaceFrictionMultiplier": 0.94,
+      "gpuReflectionLoad": "medium",
+      "notes": "Soft alpine morning fog with subtle damp asphalt sheen."
+    },
+    {
+      "id": "alpine-sun",
+      "name": "Alpine sun",
+      "isDefault": false,
+      "surfaceFrictionMultiplier": 1.0,
+      "gpuReflectionLoad": "low",
+      "notes": "Maximum dry-asphalt traction and lowest fragment-shader cost; best for 350 km/h benchmarks and low-end GPUs."
+    },
+    {
+      "id": "golden-hour",
+      "name": "Golden hour",
+      "isDefault": false,
+      "surfaceFrictionMultiplier": 0.98,
+      "gpuReflectionLoad": "medium",
+      "notes": "Warm low-angle sunset lighting ideal for Kestrel Tunnel and Raven Lake runs."
+    },
+    {
+      "id": "after-rain",
+      "name": "After rain",
+      "isDefault": false,
+      "surfaceFrictionMultiplier": 0.84,
+      "gpuReflectionLoad": "high",
+      "notes": "Post-storm mirror puddles and reduced rear grip; ideal for Supra (#11) and Skyline R34 (#13) drift chains."
+    },
+    {
+      "id": "storm",
+      "name": "Storm",
+      "isDefault": false,
+      "surfaceFrictionMultiplier": 0.78,
+      "gpuReflectionLoad": "very_high",
+      "notes": "Active rain particles plus wet PBR road reflections; press L for headlights. Avoid on integrated GPUs below 30 FPS."
+    },
+    {
+      "id": "blue-hour",
+      "name": "Blue hour",
+      "isDefault": false,
+      "surfaceFrictionMultiplier": 0.95,
+      "gpuReflectionLoad": "medium_high",
+      "notes": "Twilight urban lighting across Highvale City and North Quarter."
+    }
+  ],
+  "hardwareOptimizationProfiles": [
+    {
+      "tier": "desktop_discrete_gpu",
+      "recommendedBuild": "full_180mb",
+      "autoGraphics": true,
+      "qualityPreset": 2,
+      "renderScale": 1.0,
+      "fpsLimit": 60,
+      "recommendedWeather": "Any (including Storm / After rain)"
+    },
+    {
+      "tier": "integrated_laptop_or_chromebook",
+      "recommendedBuild": "full_180mb",
+      "autoGraphics": true,
+      "qualityPreset": 1,
+      "renderScale": 0.75,
+      "fpsLimit": 30,
+      "recommendedWeather": "Alpine sun or Golden hour"
+    },
+    {
+      "tier": "mid_range_mobile_or_4gb_ram",
+      "recommendedBuild": "lite_69mb",
+      "autoGraphics": true,
+      "qualityPreset": 0,
+      "renderScale": 0.75,
+      "fpsLimit": 30,
+      "recommendedWeather": "Alpine sun"
+    }
+  ]
+}
