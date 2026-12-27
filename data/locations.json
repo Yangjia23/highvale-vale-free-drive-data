@@ -1,13 +1,125 @@
-[
-  {"name": "Summit Lodge", "highlight": "Starting lot with flagship Porsche 911 Turbo S (#08)"},
-  {"name": "Amber Canyon", "highlight": "Sweeping mountain S-curves ideal for handbrake drifting"},
-  {"name": "Lookout Bend", "highlight": "Scenic cliffside hairpin overlooking the valley"},
-  {"name": "Sable Crossing", "highlight": "Open traffic intersection connecting valley roads"},
-  {"name": "North Parkway", "highlight": "Long high-speed straight for ~350 km/h Shift nitro runs"},
-  {"name": "Union Station", "highlight": "Urban transit hub with active AI street traffic"},
-  {"name": "Highvale City", "highlight": "9x9 downtown street grid for urban cruising and car-swapping"},
-  {"name": "North Quarter", "highlight": "Northern city avenues linking to highway exits"},
-  {"name": "Kestrel Pass", "highlight": "Mountain approach leading directly into Kestrel Tunnel"},
-  {"name": "Raven Lake", "highlight": "Lakeside road with dramatic Golden Hour and Blue Hour reflections"},
-  {"name": "Glacier Road", "highlight": "High-elevation scenic alpine stretch"}
-]
+{
+  "dataset": "highvale-v1.1-raven-valley-atlas",
+  "version": "1.1.0",
+  "coordinateSystem": {
+    "units": "meters (1:1 world scale)",
+    "northAxis": "-Z",
+    "southAxis": "+Z",
+    "fastTravelKey": "M",
+    "gpsDrivingLineKey": "Z",
+    "sourceModule": "src/atlas.js"
+  },
+  "totalDepots": 11,
+  "depots": [
+    {
+      "depotNumber": "01",
+      "id": "summit-lodge",
+      "name": "Summit Lodge",
+      "regionTag": "Start Depot",
+      "zMeters": 1100.0,
+      "isDefaultSpawn": true,
+      "recommendedActivity": "Spawn point, F boarding & E engine ignition practice",
+      "highlight": "Southern alpine heights where the flagship Porsche 911 Turbo S (#08) spawns."
+    },
+    {
+      "depotNumber": "02",
+      "id": "amber-canyon",
+      "name": "Amber Canyon",
+      "regionTag": "South Valley",
+      "zMeters": 905.0,
+      "isDefaultSpawn": false,
+      "recommendedActivity": "Downhill rhythm S-curves & weight-transfer braking",
+      "highlight": "Sweeping downhill canyon turns descending northward from Summit Lodge."
+    },
+    {
+      "depotNumber": "03",
+      "id": "lookout-bend",
+      "name": "Lookout Bend",
+      "regionTag": "Drift Spot",
+      "zMeters": 719.0,
+      "isDefaultSpawn": false,
+      "recommendedActivity": "Wet-asphalt Space handbrake drifting (Supra #11 / R34 #13)",
+      "highlight": "Elevated canyon hairpin overlooking Raven Valley; #1 spot for After rain drift chains."
+    },
+    {
+      "depotNumber": "04",
+      "id": "sable-crossing",
+      "name": "Sable Crossing",
+      "regionTag": "Mid Valley",
+      "zMeters": 369.0,
+      "isDefaultSpawn": false,
+      "recommendedActivity": "River-bridge transitions & outer loop routing",
+      "highlight": "River-approach junction linking southern canyon bends to Raven River and central highway."
+    },
+    {
+      "depotNumber": "05",
+      "id": "north-parkway",
+      "name": "North Parkway",
+      "regionTag": "Top Speed",
+      "zMeters": 35.0,
+      "isDefaultSpawn": false,
+      "recommendedActivity": "350 km/h top-speed benchmarking & 70-84% Rocket Launch runs",
+      "highlight": "Widest central straightaway engineered for sustained Shift nitro top-speed runs."
+    },
+    {
+      "depotNumber": "06",
+      "id": "union-station",
+      "name": "Union Station",
+      "regionTag": "City Gateway",
+      "zMeters": -366.0,
+      "isDefaultSpawn": false,
+      "recommendedActivity": "High-density AI traffic weaving & urban entry",
+      "highlight": "Urban transition boulevard marking the southern gateway into downtown traffic."
+    },
+    {
+      "depotNumber": "07",
+      "id": "highvale-city",
+      "name": "Highvale City",
+      "regionTag": "9x9 Downtown",
+      "zMeters": -786.0,
+      "isDefaultSpawn": false,
+      "recommendedActivity": "On-foot street car-swapping (press F to exit, G to hail AI traffic)",
+      "highlight": "Full 9x9 urban avenue grid populated with active AI vehicles."
+    },
+    {
+      "depotNumber": "08",
+      "id": "north-quarter",
+      "name": "North Quarter",
+      "regionTag": "North City",
+      "zMeters": -973.6,
+      "isDefaultSpawn": false,
+      "recommendedActivity": "90-degree block cornering & Blue hour night photography",
+      "highlight": "Northernmost urban district with tight city intersections and wet street reflections."
+    },
+    {
+      "depotNumber": "09",
+      "id": "kestrel-pass",
+      "name": "Kestrel Pass & Kestrel Tunnel",
+      "regionTag": "Signature Pass",
+      "zMeters": 964.0,
+      "isDefaultSpawn": false,
+      "recommendedActivity": "200+ km/h Golden hour nitro runs through rock-cut tunnel",
+      "highlight": "Eastern alpine climb featuring the signature rock-cut Kestrel Tunnel."
+    },
+    {
+      "depotNumber": "10",
+      "id": "raven-lake",
+      "name": "Raven Lake",
+      "regionTag": "West Lake",
+      "zMeters": 329.0,
+      "isDefaultSpawn": false,
+      "recommendedActivity": "Scenic lakeside cruising & WebGL 2 planar water reflection tests",
+      "highlight": "Western shoreline loop hugging Raven Lake along the outer wilderness highway."
+    },
+    {
+      "depotNumber": "11",
+      "id": "glacier-road",
+      "name": "Glacier Road",
+      "regionTag": "NW Mountain",
+      "zMeters": -863.0,
+      "isDefaultSpawn": false,
+      "recommendedActivity": "High-speed aero endurance & northwestern alpine loop",
+      "highlight": "High-elevation northwestern pass linking Wilderness Road to northern alpine vistas."
+    }
+  ]
+}
