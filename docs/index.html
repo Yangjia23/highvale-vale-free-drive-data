@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Highvale v1.1 &amp; Vale Free Drive Open WebGL 2 Telemetry Dataset</title>
+  <meta name="description" content="Open MIT reference dataset for Highvale v1.1 (Vale Free Drive): 24-car top speed benchmarks, 70-84% Rocket Launch RPM window, 11 Raven Valley coordinates, and 69MB vs 180MB WebGL 2 profiles." />
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 880px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.65; color: #111827; }
+    h1, h2 { color: #0f172a; }
+    table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; font-size: 0.94rem; }
+    th, td { border: 1px solid #e2e8f0; padding: 0.6rem 0.75rem; text-align: left; }
+    th { background: #f8fafc; }
+    code { background: #f1f5f9; padding: 0.15rem 0.35rem; border-radius: 4px; font-size: 0.9em; }
+    a { color: #0284c7; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1>Highvale v1.1 (Vale Free Drive) — WebGL 2 Physics &amp; Telemetry Reference</h1>
+  <p>Static HTML companion reference for the open MIT JSON dataset covering <a href="https://highvalegame.com/">Highvale Game</a> (<a href="https://highvalegame.com/">https://highvalegame.com/</a>) and its dual-bundle <a href="https://highvalegame.com/vale-free-drive">Vale Free Drive</a> open-world driving stage (<a href="https://highvalegame.com/vale-free-drive">https://highvalegame.com/vale-free-drive</a>).</p>
+
+  <h2>1. Dual-Bundle WebGL 2 Memory &amp; Cold-Start Profiles (69 MB Lite vs. 180 MB Full)</h2>
+  <table>
+    <thead>
+      <tr><th>Bundle Tier</th><th>Payload Size</th><th>Target Hardware</th><th>Texture &amp; Reflection Profile</th><th>Live Stage</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Lite Stage</td>
+        <td>69 MB</td>
+        <td>4 GB–6 GB Mobile / Laptop iGPU</td>
+        <td>Compressed environment maps, safe single-context WebGL 2 swap via <code>about:blank</code></td>
+        <td><a href="https://highvalegame.com/vale-free-drive">69 MB Lite vs. 180 MB Full Vale Free Drive stage</a></td>
+      </tr>
+      <tr>
+        <td>Full Stage</td>
+        <td>180 MB</td>
+        <td>Desktop Discrete GPU / 8 GB+ RAM</td>
+        <td>Full 24-car showroom textures, 6 dynamic weather reflection presets across Raven Valley</td>
+        <td><a href="https://highvalegame.com/">Play Highvale v1.1 in Browser</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. Core Telemetry Sub-References</h2>
+  <ul>
+    <li><strong>Vehicle Speed &amp; Gear Ratios</strong>: <a href="https://highvalegame.com/fastest-cars">24-car top speed &amp; 70–84% Rocket Launch benchmarks</a> (up to ~350 km/h on highway straights).</li>
+    <li><strong>Fast-Travel Depots</strong>: <a href="https://highvalegame.com/map">Raven Valley 11-depot coordinate map</a> (northbound <code>-Z</code> meter-scale coordinates extracted from <code>atlas.js</code>).</li>
+    <li><strong>GPU Troubleshooting</strong>: <a href="https://highvalegame.com/webgl-fix">WebGL 2 black screen &amp; mobile FPS fix guide</a> (hardware acceleration, SwiftShader detection, and shader warmup).</li>
+  </ul>
+
+  <p>JSON files (<code>data/cars.json</code>, <code>data/locations.json</code>, <code>data/weather-webgl-profiles.json</code>): <a href="https://github.com/Yangjia23/highvale-vale-free-drive-data">Yangjia23/highvale-vale-free-drive-data</a> · MIT License.</p>
+</body>
+</html>
